@@ -1,0 +1,26 @@
+# Release Notes
+
+Generated automatically on every production deployment.
+Each release includes Jira + Git traceability and an ISO 27001 audit log.
+
+| Version | Date | Page |
+|---|---|---|
+| v1.3.1 | 2026-03-12 | [[Release-Notes-v1.3.1]] |
+| v1.3.0 | 2026-03-12 | [[Release-Notes-v1.3.0]] |
+| v1.2.0 | 2026-03-12 | [[Release-Notes-v1.2.0]] |
+| v1.1.0 | 2026-03-12 | [[Release-Notes-v1.1.0]] |
+| v1.0.0 | 2026-03-12 | [[Release-Notes-v1.0.0]] |
+| v0.7.2 | 2026-03-12 | [[Release-Notes-v0.7.2]] |
+| v0.7.1 | 2026-03-12 | [[Release-Notes-v0.7.1]] |
+| v0.7.0 | 2026-03-12 | [[Release-Notes-v0.7.0]] |
+| v0.6.0 | 2026-03-12 | [[Release-Notes-v0.6.0]] |
+| v0.5.0 | 2026-03-12 | [[Release-Notes-v0.5.0]] |
+| v0.4.0 | 2026-03-12 | [[Release-Notes-v0.4.0]] |
+| v0.3.3 | 2026-03-12 | [[Release-Notes-v0.3.3]] |
+| v0.3.2 | 2026-03-12 | [[Release-Notes-v0.3.2]] |
+| v0.3.1 | 2026-03-12 | [[Release-Notes-v0.3.1]] |
+| v0.3.0 | 2026-03-12 | [[Release-Notes-v0.3.0]] |
+| v0.2.0 | 2026-03-12 | [[Release-Notes-v0.2.0]] |
+| v0.1.0 | 2026-03-12 | [[Release-Notes-v0.1.0]] |
+
+_Retrospective notes generated for all releases prior to v1.3.1._
