@@ -18,6 +18,7 @@ Each release includes Jira + Git traceability and an ISO 27001 audit log.
 | v1.3.1 | 2026-03-12 | [[Release-Notes-v1.3.1]] |
 | v1.3.0 | 2026-03-12 | [[Release-Notes-v1.3.0]] |
 | v1.2.0 | 2026-03-12 | [[Release-Notes-v1.2.0]] |
+| v1.14.5 | 2026-11-14 | [[Release-Notes-v1.14.5]] |
 | v1.14.4 | 2026-10-22 | [[Release-Notes-v1.14.4]] |
 | v1.14.3 | 2026-08-18 | [[Release-Notes-v1.14.3]] |
 | v1.14.2 | 2026-08-13 | [[Release-Notes-v1.14.2]] |
@@ -46,4 +47,4 @@ Each release includes Jira + Git traceability and an ISO 27001 audit log.
 | v0.2.0 | 2026-03-12 | [[Release-Notes-v0.2.0]] |
 | v0.1.0 | 2026-03-12 | [[Release-Notes-v0.1.0]] |
 
-_Last updated: v1.14.4_
+_Last updated: v1.14.5_
